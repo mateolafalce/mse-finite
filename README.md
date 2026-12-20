@@ -1,13 +1,3 @@
 # mse-finite
 
-## GitHub configuration
-
-To set up your new GitHub repository, follow these steps:
-
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
+If `s` is a nonempty finite set and `μ` is the average of the values `x i` over `s`, then for every real `a` one has `∑ (x i - a)^2 = ∑ (x i - μ)^2 + |s| (μ - a)^2`. The extra term is nonnegative, so the average minimizes the sum of squares. To fetch Mathlib and compile the proof: `lake exe cache get` and `lake build`.

@@ -1,1 +1,3 @@
-import MseFinite.Basic
+module
+
+public import MseFinite.MeanSquaredError
